@@ -4,11 +4,11 @@ Work out what missed follow-ups cost your business, and what to say to the peopl
 
 - **23 calculators**, each for one industry: no-shows, unsold estimates, late payments, lapsed renewals, missed visits, open spots.
 - **One follow-up guide per industry**: when to contact people, call scripts, the calling rules and, in most of them, the numbers to track.
-- **Two skills** that put them to use: `follow-up-cost-review` turns your totals into a yearly figure, the number that moves it most and a short plan; `follow-up-script` writes a phone script, voicemail, text or email, with the calling rules that apply.
+- **Two skills** that put them to use: `follow-up-cost-review` turns your totals into one clear figure, the number that moves it most and a short plan; `follow-up-script` writes a phone script, voicemail, text or email, with the calling rules that apply.
 
 Free, read-only, no account. For owners and managers of US service businesses, and for the people who advise them.
 
-*Hotels, restaurants, property managers, law firms, private schools, child care, insurance agencies, dental, optometry, physical therapy, pharmacies, veterinary clinics, auto repair, HVAC, plumbing, electrical, roofing, landscaping, moving, cleaning, pool service, appliance repair and acquisition search.*
+*Hotels, restaurants, property managers, law firms, private schools, child care, insurance agencies, dental, optometry, physical therapy, pharmacies, veterinary clinics, auto repair, HVAC, plumbing, electrical, roofing, landscaping, moving, cleaning, pool service, appliance repair, and firms looking for companies to buy.*
 
 ## Questions to try
 
@@ -31,7 +31,7 @@ An answer gives the main figure, how it breaks down, a what-if, and a link to th
 
 ## Help
 
-[Help and common problems](https://cantelle.app/ai-assistants?utm_source=claude&utm_medium=directory), or write to support@cantelle.app.
+[Help and common problems](https://cantelle.app/ai-assistants?utm_source=claude&utm_medium=directory), or write to support@cantelle.app. To report a security problem: [cantelle.app/security](https://cantelle.app/security).
 
 ## Who makes it
 

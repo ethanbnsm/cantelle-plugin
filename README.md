@@ -10,7 +10,7 @@ Work out what missed follow-ups cost your business, and what to say to the peopl
 
 Free, read-only, no account. For owners and managers of US service businesses, and for the people who advise them.
 
-*Hotels, restaurants, property managers, law firms, private schools, child care, insurance agencies, dental, optometry, physical therapy, pharmacies, veterinary clinics, auto repair, HVAC, plumbing, electrical, roofing, landscaping, moving, cleaning, pool service, appliance repair and acquisition search.*
+*Hotels, restaurants, property managers, law firms, private schools, child care, insurance agencies, dental, optometry, physical therapy, pharmacies, veterinary clinics, auto repair, HVAC, plumbing, electrical, roofing, landscaping, moving, cleaning, pool service, appliance repair, and firms looking for companies to buy.*
 
 Claude, for example, shows the answer as a card like this one:
 
@@ -97,7 +97,7 @@ An answer gives the main figure, how it breaks down, a what-if, and a link to th
 
 ## Help
 
-[Setup and common problems](https://cantelle.app/ai-assistants?utm_source=github&utm_medium=directory), or write to support@cantelle.app.
+[Setup and common problems](https://cantelle.app/ai-assistants?utm_source=github&utm_medium=directory), or write to support@cantelle.app. To report a security problem: [cantelle.app/security](https://cantelle.app/security).
 
 ## Who makes it
 

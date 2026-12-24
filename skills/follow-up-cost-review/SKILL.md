@@ -5,7 +5,7 @@ description: Work out what missed follow-ups cost a business and what to fix fir
 
 # Follow-up cost review
 
-Turn a business's own totals into one yearly figure, the number that moves it most, and a short plan.
+Turn a business's own totals into one clear figure, the number that moves it most, and a short plan.
 
 The calculators are a free hosted service run by Cantelle, the publisher of this skill. The totals in each call go to `cantelle.app`, which works out the answer and does not keep them.
 
@@ -26,7 +26,7 @@ Send totals only. If the user pastes names, dates of birth or account details, l
 
 ## 3. Read the result honestly
 
-- Lead with the figure and its period.
+- Lead with the figure and its period, exactly as the tool words them. Most figures cover a year; some cover a month or a season, and unsigned electrical estimates or roofing claims are a total for today. Never turn one into another: past-due rent for a month, times twelve, is not a year's loss.
 - Name each example input. If an example drives the headline, say that the figure is not theirs yet and ask for the real number.
 - It is an estimate of what is at stake, not money that will come back. Never promise a recovery.
 
@@ -40,4 +40,4 @@ Offer a follow-up plan. If the user wants it, call `get_follow_up_guide` for the
 
 ## Output
 
-**[Figure] a year** in one sentence, then: numbers used (theirs / examples), the what-if table, the first thing to change, the next step. Keep it under a page.
+**[Figure and its period]** in one sentence, then: numbers used (theirs / examples), the what-if table, the first thing to change, the next step. Keep it under a page.
