@@ -28,5 +28,8 @@
     "hvac",
     "law firm"
   ],
-  "privacyPolicyUrl": "https://cantelle.app/privacy"
+  "documentationUrl": "https://cantelle.app/ai-assistants?utm_source=claude&utm_medium=directory",
+  "supportUrl": "https://cantelle.app/ai-assistants?utm_source=claude&utm_medium=directory",
+  "privacyPolicyUrl": "https://cantelle.app/privacy",
+  "termsOfServiceUrl": "https://cantelle.app/terms"
 }
