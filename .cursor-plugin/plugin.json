@@ -1,8 +1,8 @@
 {
   "name": "cantelle",
   "displayName": "Cantelle",
-  "version": "1.0.1",
-  "description": "Work out what no-shows, unsold estimates, late payments and lapsed renewals cost a business. 23 calculators, one per industry, a follow-up guide for each, and two skills: a cost review and a script writer. Free, read-only, no sign-in.",
+  "version": "1.0.2",
+  "description": "Work out what no-shows, unsold estimates, late payments and lapsed renewals cost a business. 23 calculators, one per industry, a follow-up guide for each, and two skills: a cost review and a script writer. Free, read-only, no sign-in. Results are estimates, not financial or legal advice. Privacy: https://cantelle.app/privacy · Terms: https://cantelle.app/terms",
   "author": {
     "name": "Cantelle",
     "email": "support@cantelle.app"

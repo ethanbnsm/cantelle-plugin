@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cantelle",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "What missed follow-ups cost a business, and what to say to the people you follow up with: 23 industry calculators, their guides and two skills. Free, read-only, no account.",
   "author": {
     "name": "Cantelle",

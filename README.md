@@ -69,7 +69,7 @@ agy plugin install https://github.com/ethanbnsm/cantelle-plugin
 hermes plugins install ethanbnsm/cantelle-plugin --enable
 ```
 
-Hermes asks before it uses a tool, until you choose *Session* or *Always* for that tool.
+Hermes 1.0 and later ask before they use a tool, until you choose *Session* or *Always* for that tool. Hermes 0.23.6 and earlier run read-only tools without asking.
 
 ## Questions to try
 
@@ -77,18 +77,27 @@ Hermes asks before it uses a tool, until you choose *Session* or *Always* for th
 - My 40-room hotel sells 80% of its rooms at $220 a night, and 5% of bookings never show up. What does that cost me a year?
 - Write me a follow-up plan and a short call script for dental patients who left with treatment unscheduled.
 
-An answer gives the main figure, how it breaks down, a what-if, and a link to the same calculator with its formula. If you leave a number out, an example is used and the answer says so. It is an estimate from your own totals, not a forecast, and not financial or legal advice.
+An answer gives the main figure, how it breaks down, a what-if, and a link to the same calculator with its formula. If you leave a number out, the answer names it and says what it used instead. It is an estimate from your own totals, not a forecast, and not financial or legal advice.
 
 ## Your data
 
 - **No program to install.** This repository holds settings, pictures and short text instructions. The calculators run on our server. Some apps show a card with the answer: when you change a number on it, the card works out the new figure on your device and sends us nothing.
-- **What is sent.** When your assistant uses a tool, it sends that tool's inputs to `cantelle.app`: the totals you gave, or the industry and the part of the guide you asked for. We work out the answer, send it back and keep neither.
+- **What is sent.** When your assistant uses a tool, it sends that tool's inputs to `cantelle.app`: the totals you gave, or the industry and the part of the guide you asked for. We work out the answer, send it back and keep neither. Some apps add technical details. ChatGPT, for example, can send an anonymous ID and an approximate location. We do not use, keep or log them.
 - **What is logged.** The name of the tool used, never the numbers. Our host, Vercel, keeps its usual technical log of the request, with the IP address; the part we can read is deleted within 30 days.
-- **Links.** Links in the answers carry `utm_source=ai-assistant`, so that we can count the visits that come from assistants. A calculator link holds your numbers after the `#`, the part of an address that browsers do not send.
+- **Links.** Links to cantelle.app in the answers carry `utm_source=ai-assistant`, so that we can count the visits that come from assistants. A calculator link holds your numbers after the `#`, the part of an address that browsers do not send.
 - **Business totals only.** Never send a customer's, patient's or tenant's details.
 - **Read-only.** The 24 tools change nothing. They live on our server, so they can change without a new version of this repository.
 
-[Privacy policy](https://cantelle.app/privacy) · [Terms](https://cantelle.app/terms)
+## Terms of use
+
+The plugin, the calculators and the guides are free. You may use their answers, plans and scripts in your own business. By using them you accept these terms.
+
+- **An estimate, not a promise.** A figure is worked out from the numbers you give and says nothing about what you will recover. The guides are general information. Nothing here is financial, legal or medical advice.
+- **Your calls are yours.** Rules on calls, texts, fees and privacy change and differ by state. Check the ones that apply to you before you contact people. You are responsible for what you send and say.
+- **Totals only.** Do not send details that identify a customer, patient, client or tenant.
+- **As it is.** Everything is provided as it is and as available, without warranty of any kind, and can change or stop at any time. To the extent the law allows, neither Cantelle nor the people behind it are liable for a loss that comes from using it, and never for more than $100 in total.
+
+The [terms](https://cantelle.app/terms) and the [privacy policy](https://cantelle.app/privacy) of cantelle.app apply as well. Questions: support@cantelle.app.
 
 ## In this repository
 
@@ -101,8 +110,10 @@ An answer gives the main figure, how it breaks down, a what-if, and a link to th
 
 ## Who makes it
 
-[Cantelle](https://cantelle.app/?utm_source=github&utm_medium=directory) is an AI voice agent that calls a business's existing customers, in its name, about open estimates, renewals, appointments and balances. It says it is an AI. The calculators and guides are free and work without it.
+[Cantelle](https://cantelle.app/?utm_source=github&utm_medium=directory) is an AI voice agent that calls a business's existing customers, in its name, about open estimates, renewals, appointments and balances. For investment firms, it calls the owners of companies they would like to buy. It says it is an AI. The calculators and guides are free and work without it.
 
 ## License
 
-[MIT](LICENSE) for the settings and skills in this repository. The Cantelle name and logo, and the guides and calculators served at cantelle.app, are not covered by it.
+[MIT](LICENSE) for the settings and skills in this repository. It does not cover the Cantelle name and logo, the pictures in `assets/`, or the guides and calculators served at cantelle.app.
+
+The other product names on this page belong to their owners, who do not sponsor or endorse this plugin.
