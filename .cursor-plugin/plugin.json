@@ -1,0 +1,37 @@
+{
+  "name": "cantelle",
+  "displayName": "Cantelle",
+  "version": "1.0.0",
+  "description": "Work out what no-shows, unsold estimates, late payments and lapsed renewals cost a business. 23 calculators, one per industry, a follow-up guide for each, and two skills: a cost review and a script writer. Free, read-only, no sign-in.",
+  "author": {
+    "name": "Cantelle",
+    "email": "support@cantelle.app"
+  },
+  "homepage": "https://cantelle.app/ai-assistants",
+  "repository": "https://github.com/ethanbnsm/cantelle-plugin",
+  "license": "MIT",
+  "keywords": [
+    "cantelle",
+    "follow-up",
+    "no-show",
+    "unsold estimates",
+    "late payments",
+    "past-due invoices",
+    "renewals",
+    "customer recall",
+    "revenue calculator",
+    "call script",
+    "hotel",
+    "restaurant",
+    "dental",
+    "hvac",
+    "law firm"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": {
+    "cantelle": {
+      "url": "https://cantelle.app/mcp"
+    }
+  }
+}

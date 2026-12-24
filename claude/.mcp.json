@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cantelle": {
+      "type": "http",
+      "url": "https://cantelle.app/mcp"
+    }
+  }
+}

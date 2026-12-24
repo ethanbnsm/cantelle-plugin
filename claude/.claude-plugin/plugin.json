@@ -1,0 +1,32 @@
+{
+  "name": "cantelle",
+  "displayName": "Cantelle",
+  "version": "1.0.0",
+  "description": "What missed follow-ups cost a business, and what to say to the people you follow up with: 23 industry calculators, their guides and two skills. Free, read-only, no account.",
+  "author": {
+    "name": "Cantelle",
+    "email": "support@cantelle.app",
+    "url": "https://cantelle.app"
+  },
+  "homepage": "https://cantelle.app/ai-assistants",
+  "repository": "https://github.com/ethanbnsm/cantelle-plugin",
+  "license": "MIT",
+  "keywords": [
+    "cantelle",
+    "follow-up",
+    "no-show",
+    "unsold estimates",
+    "late payments",
+    "past-due invoices",
+    "renewals",
+    "customer recall",
+    "revenue calculator",
+    "call script",
+    "hotel",
+    "restaurant",
+    "dental",
+    "hvac",
+    "law firm"
+  ],
+  "privacyPolicyUrl": "https://cantelle.app/privacy"
+}

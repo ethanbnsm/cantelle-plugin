@@ -1,0 +1,15 @@
+{
+  "name": "cantelle",
+  "description": "What missed follow-ups cost a business, and what to say to the people you follow up with. One plugin, free and read-only.",
+  "owner": {
+    "name": "Cantelle",
+    "email": "support@cantelle.app"
+  },
+  "plugins": [
+    {
+      "name": "cantelle",
+      "source": "./claude",
+      "description": "What missed follow-ups cost a business, and what to say to the people you follow up with: 23 industry calculators, their guides and two skills. Free, read-only, no account."
+    }
+  ]
+}
